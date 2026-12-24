@@ -1,4 +1,4 @@
-# MindGate — Computer Science GATE Questions & On-Demand Diagram Guide
+# MindGate —  GATE Questions & On-Demand Diagram Guide
 
 This document explains the **idea**, **architecture**, **complete list of code changes**, and **how to manage images/diagrams** in MindGate while keeping all previous app functionality intact.
 
